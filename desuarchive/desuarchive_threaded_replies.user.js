@@ -28,25 +28,19 @@
             margin-bottom: 6px;
         }
         .thread_replies_container {
-            margin-left: 8px;
-            padding-left: 8px;
+            margin-left: 25px;
             border-left: 1px dashed #666;
-            margin-top: 4px;
+            padding-left: 10px;
+            margin-top: 10px;
             display: flex;
             flex-direction: column;
-            gap: 4px;
-        }
-        /* Cap indentation past 5 nesting levels so deep chains stay readable */
-        .thread_replies_container .thread_replies_container .thread_replies_container .thread_replies_container .thread_replies_container .thread_replies_container {
-            margin-left: 2px;
-            padding-left: 4px;
+            gap: 5px;
         }
         article.post.is_nested {
             border: 1px solid rgba(128, 128, 128, 0.2) !important;
-            margin: 0 !important;
+            margin-bottom: 0 !important;
             width: auto !important;
             display: block !important;
-            min-width: 0;
         }
         .thread-toggle {
             cursor: pointer;
@@ -64,10 +58,7 @@
             display: none !important;
         }
         @media (max-width: 800px) {
-            .thread_replies_container {
-                margin-left: 4px;
-                padding-left: 6px;
-            }
+            .thread_replies_container { margin-left: 10px; }
         }
     `;
     document.head.appendChild(style);
